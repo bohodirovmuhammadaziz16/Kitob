@@ -1,0 +1,6 @@
+{
+  "name": "BookVerse — O‘zbek Elektron Kutubxonasi",
+  "description": "O‘zbek adabiyoti va jahon adabiyotining o‘zbek tilidagi nashrlariga bag‘ishlangan zamonaviy raqamli kutubxona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
